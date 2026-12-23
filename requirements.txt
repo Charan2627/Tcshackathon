@@ -1,0 +1,13 @@
+
+streamlit
+pandas
+plotly
+python-dotenv
+langchain-openai
+langchain-core
+httpx
+openpyxl
+xlrd
+pdfplumber
+python-docx
+python-pptx
